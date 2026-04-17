@@ -4,7 +4,7 @@ icon: "\U0001F33F"
 favorite: true
 home: true
 createdAt: '2026-04-17T12:00:00.000Z'
-updatedAt: '2026-04-17T12:42:37.718Z'
+updatedAt: '2026-04-17T12:42:50.489Z'
 updatedBy: Ammar
 ---
 # Inbox
