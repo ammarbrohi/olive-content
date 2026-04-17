@@ -2,7 +2,7 @@
 title: Inbox
 icon: "\U0001F4E5"
 createdAt: '2026-04-17T12:00:00.000Z'
-updatedAt: '2026-04-17T12:37:18.180Z'
+updatedAt: '2026-04-17T12:38:42.601Z'
 updatedBy: Ammar
 ---
 # Inbox
