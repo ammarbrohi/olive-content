@@ -1,10 +1,10 @@
 ---
 title: Welcome to Olive
-icon: 🌿
-home: true
+icon: "\U0001F33F"
 favorite: true
+home: true
 createdAt: '2026-04-17T12:00:00.000Z'
-updatedAt: '2026-04-17T12:00:00.000Z'
+updatedAt: '2026-04-17T12:34:31.921Z'
 updatedBy: Ammar
 ---
 # Welcome to Olive
@@ -24,7 +24,7 @@ Olive is a local-first, Notion-style editor for your markdown files. Nothing is 
 
 [Projects](./projects) — page folder with sub-pages
 
-[Docs](./docs/readme) — group folder (no index.md)
+[Docs](./docs/readme) — group folder (no [index.md](http://index.md))
 
 [Journal](./journal) — dated entries
 
@@ -32,6 +32,6 @@ Olive is a local-first, Notion-style editor for your markdown files. Nothing is 
 
 ## Shortcuts
 
-- `⌘K` — search
+- `⌘ K` — search
 - `/page` — new sub-page
 - Double-click sidebar row — rename
