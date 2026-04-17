@@ -1,18 +1,37 @@
 ---
-title: Inbox
-icon: "\U0001F33F"
+title: Welcome to Olive
+icon: 🌿
 favorite: true
 home: true
 createdAt: '2026-04-17T12:00:00.000Z'
-updatedAt: '2026-04-17T12:46:01.422Z'
+updatedAt: '2026-04-17T12:50:00.000Z'
 updatedBy: Ammar
 ---
-# Inbox
+# Welcome to Olive
 
-Quick captures before they get a home.
+Olive is a local-first, Notion-style editor for your markdown files. Nothing is in the cloud — every page lives on disk as a plain `.md` file, and every save is versioned with git.
 
-- [ ] Think about weekly review template
+## Start here
 
-- [ ] Add inline images
+- Press **⌘K** to search page titles **and** full content
+- Type **/** in the editor for a command menu (headings, lists, code, sub-pages, …)
+- Select text to pop a formatting toolbar
+- Click any sidebar row to open; hover for `⋯` actions (favorite, rename, set as home, delete)
 
-- [ ] Try syntax highlighting for a Rust snippet
+## Tour
+
+[Quickstart](/quickstart) — five-minute feature tour
+
+[Projects](/projects) — page folder with sub-pages
+
+[Docs](/docs/README) — group folder (no index.md)
+
+[Journal](/journal) — dated entries
+
+[Inbox](/inbox) — quick captures
+
+## Shortcuts
+
+- `⌘K` — search
+- `/page` — new sub-page
+- Double-click sidebar row — rename
