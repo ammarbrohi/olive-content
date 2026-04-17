@@ -2,7 +2,7 @@
 title: Olive
 icon: "\U0001F33F"
 createdAt: '2026-04-17T12:00:00.000Z'
-updatedAt: '2026-04-17T12:48:12.996Z'
+updatedAt: '2026-04-17T12:48:51.199Z'
 updatedBy: Ammar
 ---
 # Olive
