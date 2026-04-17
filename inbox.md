@@ -1,8 +1,8 @@
 ---
 title: Inbox
-icon: 📥
+icon: "\U0001F4E5"
 createdAt: '2026-04-17T12:00:00.000Z'
-updatedAt: '2026-04-17T12:00:00.000Z'
+updatedAt: '2026-04-17T12:28:43.506Z'
 updatedBy: Ammar
 ---
 # Inbox
@@ -10,5 +10,7 @@ updatedBy: Ammar
 Quick captures before they get a home.
 
 - [ ] Think about weekly review template
+
 - [ ] Add inline images
+
 - [ ] Try syntax highlighting for a Rust snippet
