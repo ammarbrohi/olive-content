@@ -4,7 +4,7 @@ icon: "\U0001F33F"
 favorite: true
 home: true
 createdAt: '2026-04-17T12:00:00.000Z'
-updatedAt: '2026-04-17T12:34:37.952Z'
+updatedAt: '2026-04-17T12:34:52.776Z'
 updatedBy: Ammar
 ---
 # Welcome to Olive
@@ -36,4 +36,4 @@ Olive is a local-first, Notion-style editor for your markdown files. Nothing is 
 - `/page` — new sub-page
 - Double-click sidebar row — rename
 
-[Untitled](./untitled) 
+[Untitle](./untitled)
