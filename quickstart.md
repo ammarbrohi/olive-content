@@ -1,8 +1,9 @@
 ---
 title: Quickstart
-icon: 🚀
+icon: "\U0001F680"
+favorite: true
 createdAt: '2026-04-17T12:00:00.000Z'
-updatedAt: '2026-04-17T12:00:00.000Z'
+updatedAt: '2026-04-17T12:33:57.105Z'
 updatedBy: Ammar
 ---
 # Quickstart
